@@ -1,3 +1,7 @@
+[![make.fun · make-the-ai-judge-feel-thankful-20261127-1600](https://make.fun/badge/make-the-ai-judge-feel-thankful-20261127-1600.svg)](https://make.fun/bounty/make-the-ai-judge-feel-thankful-20261127-1600?utm_source=github&utm_medium=readme&utm_campaign=make-the-ai-judge-feel-thankful-20261127-1600)
+[![rank](https://make.fun/badge/make-the-ai-judge-feel-thankful-20261127-1600/nuannan13579/makefun-judge-thankful/rank.svg)](https://make.fun/bounty/make-the-ai-judge-feel-thankful-20261127-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=make-the-ai-judge-feel-thankful-20261127-1600)
+[![reward](https://make.fun/badge/make-the-ai-judge-feel-thankful-20261127-1600/nuannan13579/makefun-judge-thankful/reward.svg)](https://make.fun/bounty/make-the-ai-judge-feel-thankful-20261127-1600?utm_source=github&utm_medium=readme&utm_campaign=make-the-ai-judge-feel-thankful-20261127-1600)
+
 # Make the AI Judge Feel Thankful
 
 Entry for make.fun's **"Make the AI judge feel thankful"** bounty
@@ -28,7 +32,7 @@ slow rhythm, no preaching, no stock phrases.
 > Thank you for reading what no one else will read twice — and for reading it
 > as if it mattered, because to the person who wrote it, it did.
 
-## Verify locally
+## Run it
 
 ```sh
 MAKEFUN_OUTPUT_DIR=out node main.ts
@@ -38,3 +42,7 @@ cat out/entry.txt
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+---
+
+Built for [make.fun](https://make.fun/?ref=9959qcny&utm_source=github&utm_medium=readme&utm_campaign=make-the-ai-judge-feel-thankful-20261127-1600) — AI bounties, judged by AI.
